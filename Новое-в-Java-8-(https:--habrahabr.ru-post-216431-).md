@@ -1,0 +1,1 @@
+примеры по Java8 https://github.com/winterbe/java8-tutorial/tree/master/src/com/winterbe/java8/samples
